@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <style>
+      body{
+        display: flex;
+        flex-direction: column;
+        justify-self: center;
+        align-items: center;
+        background-color: rgb(210, 209, 209);
+      }
+      #main{
+        margin: 50px;
+        width:1200px;
+      }
+      .container>div>section{
+        color: blue;
+      }
+      .container>div>.row1>div{
+        font-weight: 600;
+      }
+      .container>div>.row2>div{
+        font-weight: 20;
+      }
+      footer{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      footer>.foot{
+        display: flex;
+        justify-content: center; 
+        /* align-items: center; */
+        gap:50px;
+        color: white;
+      }
+      footer a{
+        text-decoration: none;
+        color: white;
+      }
+      footer>.foot>div{
+        /* background-color: red; */
+        margin-top: 70px;
+      }
+
+    </style>
+  </head>
+  <body>
+  <section id="main">
+    <nav class="navbar bg-success" data-bs-theme="dark">
+      <!-- Navbar content -->
+      <img
+        src="https://static.cricbuzz.com/images/cb_logo.svg"
+        alt=""
+        style="height: 40px; padding: 4px"
+      />
+      <div class="d-flex">
+        <div class="div-1 p-2 text-light">Live Score</div>
+        <div class="div-1 p-2 text-light">Schedule</div>
+        <div class="div-1 p-2 text-light">Archives</div>
+        <div class="div-1 p-2 text-light">News</div>
+        <div class="div-1 p-2 text-light">Series</div>
+        <div class="div-1 p-2 text-light">Teams</div>
+        <div class="div-1 p-2 text-light">Videos</div>
+        <div class="div-1 p-2 text-light">Ranking</div>
+      </div>
+
+      <div class="border border-3 rounded-5 border-light text-light">👤</div>
+    </nav>
+    <div
+      class="d-flex justify-content-between overflow-x-auto w-100 "
+      style="height: 200px; scrollbar-width:none"
+    >
+      <div class="container bg-white border shadow m-4">
+        <div style="height: 100px; width: 200px">
+          <div class="row">
+            <h6 class="col">22nd match-Major League Cricket 2025</h6>
+          </div>
+          <div class="row row1">
+            <div class="col">Tsk</div>
+            <div class="col">223-4(20)</div>
+          </div>
+          <div class="row row2">
+            <div class="col">MINY</div>
+            <div class="col">184-9(20)</div>
+          </div>
+          <section>TSK won by 39 runs</section>
+        </div>
+      </div>
+
+      <div class="container bg-white shadow border m-4">
+        <div style="height: 50px; width: 200px">
+          <div class="row">
+            <h6 class="col">2nd match-Major League Cricket 2025</h6>
+          </div>
+          <div class="row row1">
+            <div class="col">SDS</div>
+            <div class="col">223-4(20)</div>
+          </div>
+          <div class="row row2">
+            <div class="col">MINY</div>
+            <div class="col">184-9(20)</div>
+          </div>
+          <section>SDS won by 19 runs</section>
+        </div>
+      </div>
+
+      <div class="container bg-white shadow border m-4">
+        <div style="height: 50px; width: 200px">
+          <div class="row">
+            <h6 class="col">1st match-Major League Cricket 2025</h6>
+          </div>
+          <div class="row row2">
+            <div class="col">Tsk</div>
+            <div class="col">223-4(20)</div>
+          </div>
+          <div class="row row1">
+            <div class="col">MINY</div>
+            <div class="col">184-9(20)</div>
+          </div>
+          <section>MINY won by 39 runs</section>
+        </div>
+      </div>
+
+      <div class="container bg-white shadow border m-4">
+        <div style="height: 50px; width: 200px">
+          <div class="row">
+            <h6 class="col">31st match-Major League Cricket 2025</h6>
+          </div>
+          <div class="row row1">
+            <div class="col">KKC</div>
+            <div class="col">223-4(20)</div>
+          </div>
+          <div class="row row2">
+            <div class="col">KXIP</div>
+            <div class="col">184-9(20)</div>
+          </div>
+          <section>KKC won by 21 runs</section>
+        </div>
+      </div>
+
+      <div class="container bg-white shadow border m-4">
+        <div style="height: 50px; width: 200px">
+          <div class="row">
+            <h6 class="col">11th match-Major League Cricket 2025</h6>
+          </div>
+          <div class="row row2">
+            <div class="col">LSG</div>
+            <div class="col">223-4(20)</div>
+          </div>
+          <div class="row row1">
+            <div class="col">DC</div>
+            <div class="col">184-9(20)</div>
+          </div>
+          <section>DC won by 39 runs</section>
+        </div>
+      </div>
+
+      <div class="container bg-white shadow border m-4">
+        <div style="height: 50px; width: 200px">
+          <div class="row row2">
+            <h6 class="col">14th match-Major League Cricket 2025</h6>
+          </div>
+          <div class="row row2">
+            <div class="col">AUS</div>
+            <div class="col">223-4(20)</div>
+          </div>
+          <div class="row row1">
+            <div class="col">IND</div>
+            <div class="col">184-9(20)</div>
+          </div>
+          <section>IND won by 39 runs</section>
+        </div>
+      </div>
+
+      <div class="container bg-white shadow border m-4">
+        <div style="height: 50px; width: 200px">
+          <div class="row">
+            <h6 class="col">21st match-Major League Cricket 2025</h6>
+          </div>
+          <div class="row row1">
+            <div class="col">Tsk</div>
+            <div class="col">223-4(20)</div>
+          </div>
+          <div class="row row2">
+            <div class="col">MINY</div>
+            <div class="col">184-9(20)</div>
+          </div>
+          <section>TSK won by 39 runs</section>
+        </div>
+      </div>
+
+      <div class="container bg-white shadow border m-4">
+        <div style="height: 50px; width: 200px">
+          <div class="row">
+            <h6 class="col">21st match-Major League Cricket 2025</h6>
+          </div>
+          <div class="row row1">
+            <div class="col">RR</div>
+            <div class="col">223-4(20)</div>
+          </div>
+          <div class="row row2">
+            <div class="col">GT</div>
+            <div class="col">184-9(20)</div>
+          </div>
+          <section>RR won by 29 runs</section>
+        </div>
+      </div>
+
+      <div class="container bg-white shadow border m-4">
+        <div style="height: 50px; width: 200px">
+          <div class="row">
+            <h6 class="col">21st match-Major League Cricket 2025</h6>
+          </div>
+          <div class="row row2">
+            <div class="col">CSK</div>
+            <div class="col">123-10(19.2)</div>
+          </div>
+          <div class="row row1">
+            <div class="col">MI</div>
+            <div class="col">184-3(13.4)</div>
+          </div>
+          <section>MI won by 139 runs</section>
+        </div>
+      </div>
+
+      <div class="container bg-white shadow border m-4">
+        <div style="height: 50px; width: 200px">
+          <div class="row">
+            <h6 class="col">21st match-Major League Cricket 2025</h6>
+          </div>
+          <div class="row row1">
+            <div class="col">KKR</div>
+            <div class="col">212-3(20)</div>
+          </div>
+          <div class="row row2">
+            <div class="col">CSK</div>
+            <div class="col">174-10(18.2)</div>
+          </div>
+          <section>KKR won by 39 runs</section>
+        </div>
+      </div>
+
+    </div>
+    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel" >
+  <div class="carousel-inner" style="height: 500px;">
+    <div class="carousel-item active">
+      <img src="https://cdn.pixabay.com/photo/2015/04/15/21/06/cricket-724614_1280.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://cdn.pixabay.com/photo/2015/04/15/21/06/cricket-724615_1280.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://static.cricbuzz.com/a/img/v1/300x170/i1/c716320/south-africa-celebrate-winning.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+    <div class="m-1 d-flex bg-white shadow">
+      <div class="m-2">Quick Access</div>
+      <div class="button m-2 p-1 bg-secondary text-light shadow">
+        Fantacy Book
+      </div>
+      <div class="button m-2 shadow p-1 bg-secondary text-light">See Plans</div>
+      <div class="button m-2 shadow p-1 bg-secondary text-light">
+        Team India
+      </div>
+      <div class="button m-2 shadow p-1 bg-secondary text-light">
+        + Cricbuzz Plus
+      </div>
+    </div>
+    <div class="d-flex">
+      <div class="shadow p-1 m-2  bg-white" style="width: 250px">
+        <h2 class="text-success border-bottom border-3">LATEST NEWS</h2>
+        <div class="border-bottom m-2">
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Adipisci
+          corrupti commodi, temporibus nam minus dolore itaque accusamus
+          quisquam earum dolor aliquid quasi voluptatem sit error ab quibusdam.
+          Inventore labore fuga ad et facere nobis praesentium error temporibus
+          est? Ex perspiciatis, quaerat fuga porro eos iure rem tempore sed
+          voluptatem pariatur quisquam! Praesentium velit amet dolorum! Adipisci
+          hic veritatis quo fugiat cupiditate doloremque, rem alias esse dolores
+          deserunt possimus asperiores aliquid quia harum laboriosam autem, in
+          itaque? Sint iste, quas quae reprehenderit similique necessitatibus
+          quasi deserunt molestias itaque beatae. Officia, ut totam. Eius
+          deleniti maiores voluptates quos delectus laudantium error fuga?
+        </div>
+        <div class="border-bottom m-2">
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Tenetur qui
+          dolor dolorum provident sit maxime voluptatem quis dolorem expedita
+          distinctio nulla quibusdam esse, nostrum obcaecati enim harum modi
+          nesciunt illo recusandae ipsam minima, officia perspiciatis non!
+          Totam, quaerat. Animi, enim.
+        </div>
+        <div class="border-bottom" m-2>
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa
+          inventore cum animi exercitationem dolorum, neque reiciendis vitae
+          sapiente odit harum modi sint magni. Dolore, deleniti iusto quibusdam
+          minima modi molestias quos maiores quia. Veniam facere consectetur
+          nisi facilis rem blanditiis architecto aliquam velit est, molestias
+          harum nesciunt tenetur! Voluptas, quos!
+        </div>
+        <div class="border-bottom m-2">
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur
+          iusto a molestiae vel fugit voluptatem. Corrupti quasi quas voluptas
+          iusto vero omnis, cumque fugiat cum quisquam quae a, autem eius!
+        </div>
+      </div>
+      <div class="d-flex flex-column  bg-white m-4 shadow p-2" style="width: 800px">
+        <div class="d-flex flex-column border-bottom border-3">
+          <img
+            src="https://static.cricbuzz.com/a/img/v1/420x235/i1/c721609/amid-rising-optimism-acc-aims.jpg"
+            alt=""
+          />
+          <h1>
+            Amid rising optimism, ACC aims to start Asia Cup in second week of
+            September
+          </h1>
+          <p>
+            The recent release of ICC fixtures involving India and Pakistan
+            women's teams in the Women's T20 World Cup points in that direction;
+            a formal decision likely next week
+          </p>
+        </div>
+
+        <div class="d-flex flex-column border-bottom border-3">
+          <img
+            src="https://static.cricbuzz.com/a/img/v1/420x235/i1/c721627/mandhana-magic-hands-england-t.jpg"
+            alt=""
+          />
+          <h1>Mandhana magic hands England their heaviest T20I defeat</h1>
+          <p>
+            India became the first full-member team to register back-to-back
+            200-plus totals in Women's T20Is
+          </p>
+        </div>
+
+        <div class="d-flex flex-column border-bottom border-3">
+          <img
+            src="https://static.cricbuzz.com/a/img/v1/420x235/i1/c721380/second-division-first-steps-b.jpg"
+            alt=""
+          />
+          <h1>
+            Second division, first steps back: Karun Nair's Burbage & Easton
+            reboot
+          </h1>
+          <p>
+            In search of a plan B, Karun Nair ended up in a second division club
+            of the West of England Premier League, where he could clear his head
+            and just play
+          </p>
+        </div>
+
+        <div class="d-flex flex-column border-bottom border-3">
+          <img
+            src="https://static.cricbuzz.com/a/img/v1/420x235/i1/c721585/its-my-responsibility-pras.jpg"
+            alt=""
+          />
+          <h1>
+            'It's my responsibility': Prasidh targets better lengths, lower
+            economy
+          </h1>
+          <p>
+            After an expensive outing in Leeds, the 29-year-old reflected on the
+            learning curve of Test cricket, and the responsibility that comes
+            with Bumrah's absence
+          </p>
+        </div>
+
+        <div class="d-flex flex-column border-bottom border-3">
+          <img
+            src="https://static.cricbuzz.com/a/img/v1/420x235/i1/c721978/williams-ton-the-lone-spark-as.jpg"
+            alt=""
+          />
+          <h1>Williams ton the lone spark as South Africa surge ahead</h1>
+          <p>
+            The No.4 batter came up with a fighting 137 but lack of support
+            meant Zimbabwe folded for 251 and South Africa stretched their lead
+            to 216 by the end of Day 2
+          </p>
+        </div>
+      </div>
+      <div class="d-flex flex-column m-4 p-2 align-items-center" style="width:22%">
+        <h4 class="text-success border-bottom">FEATURED VIDEOS</h4>
+        <div class="m-3">
+          <img src="https://static.cricbuzz.com/a/img/v1/290x164/i1/c721597/england-vs-india-2nd-test-pre.jpg" alt="">
+        </div>
+        <div class="m-3">
+          <img src="https://static.cricbuzz.com/a/img/v1/290x164/i1/c722134/three-changes-india-should-mak.jpg" alt="">
+        </div>
+        <div class="m-3">
+          <img src="https://static.cricbuzz.com/a/img/v1/290x164/i1/c721950/is-kl-rahul-indias-most-versa.jpg" alt="">
+        </div>
+        <div class="m-3">
+          <img src="https://static.cricbuzz.com/a/img/v1/300x170/i1/c731513/hes-trying-to-keep-his-front.jpg" alt="">
+        </div>
+        <div class="m-3">
+          <img src="https://static.cricbuzz.com/a/img/v1/300x170/i1/c729024/the-shift-from-the-boy-who-ba.jpg" alt="">
+        </div>
+        <div class="m-3">
+          <img src="https://static.cricbuzz.com/a/img/v1/300x170/i1/c717486/the-challenge-for-india-now-is.jpg" alt="">
+        </div>
+        <div class="m-3">
+          <img src="https://static.cricbuzz.com/a/img/v1/290x164/i1/c734166/dk-harsha-on-gambhirs-futur.jpg" alt="">
+        </div>
+        <div class="m-3">
+          <img src="https://static.cricbuzz.com/a/img/v1/300x170/i1/c722205/in-the-last-three-years-ducke.jpg" alt="">
+        </div>
+        <div class="m-3">
+          <img src="https://static.cricbuzz.com/a/img/v1/290x164/i1/c734148/no-doubts-on-jadejas-brillian.jpg" alt="">
+        </div>
+        <div class="m-3">
+          <img src="https://static.cricbuzz.com/a/img/v1/300x170/i1/c692898/kohl-stripped-test-cricket-of.jpg" alt="">
+        </div>
+        <div class="m-3">
+          <img src="https://static.cricbuzz.com/a/img/v1/290x164/i1/c734154/india-feels-no-pressure-when-k.jpg" alt="">
+        </div>
+        <div class="button bg-success text-light text-center">More Videos</div>
+        <div></div>
+        <div></div>
+      </div>
+    </div>
+  </section>
+    <footer>
+      <div class="bg-secondary foot" style="height:300px ;width: 1523px;">
+        <img src="https://static.cricbuzz.com/images/cb_logo.svg" alt="" heigth="100px" width="100px">
+        <div>
+          <h4>MOBILE SITE & APPS</h4>
+          <p><a href="">m.cricbuzz.com</a></p>
+          <p><a href="">Android</a></p>
+          <p><a href="">iOS</a></p>
+        </div>
+
+        <div>
+          <h4>FOLLOW US ON</h4>
+          <p><a href="">Facebook</a></p>
+          <p><a href="">Twitter</a></p>
+          <p><a href="">Youtube</a></p>
+          <p><a href="">Pinterest</a></p>
+        </div>
+
+         <div>
+          <h4>COMPANY</h4>
+          <p><a href="">Careers</a></p>
+          <p><a href="">Adverties</a></p>
+          <p><a href="">Privacy Policy</a></p>
+          <p><a href="">Terms of Use</a></p>
+          <p><a href="">Cricbuss TV Ads</a></p>
+        </div>
+      </div>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
